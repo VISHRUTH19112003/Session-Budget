@@ -1,0 +1,16 @@
+# Netlify configuration file
+# https://docs.netlify.com/configure-builds/file-based-configuration/
+
+[build]
+  # Command to build your Next.js site
+  command = "next build"
+  # Directory where your built site files are located
+  publish = ".next"
+
+# Optional: Specify Node.js version if needed (Netlify usually defaults to a recent LTS)
+# [build.environment]
+#   NODE_VERSION = "18" # Or your preferred Node.js version
+
+# Optional: Plugin for Next.js to optimize builds on Netlify
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
